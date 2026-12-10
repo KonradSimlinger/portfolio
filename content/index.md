@@ -9,7 +9,7 @@ description: Personal site and portfolio of Konrad Simlinger.
 
   <nav class="socials" aria-label="Social links">
     <a href="https://github.com/KonradSimlinger">Github</a>
-    <a href="https://www.linkedin.com/in/TODO">linkedin</a>
+    <a href="https://www.linkedin.com/in/konrad-simlinger-6309a5455/">linkedin</a>
     <a href="mailto:konradsimlinger@gmail.com">email</a>
     <a href="./books/">books</a>
   </nav>
