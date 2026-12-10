@@ -1,0 +1,55 @@
+filters:
+  and:
+    - file.inFolder("books")
+    - file.ext == "md"
+    - file.name != "index"
+formulas:
+  stars: '"★".repeat(number(rating)) + "☆".repeat(5 - number(rating))'
+properties:
+  file.name:
+    displayName: Title
+  author:
+    displayName: Author
+  formula.stars:
+    displayName: Rating
+  status:
+    displayName: Status
+  finished:
+    displayName: Finished
+  comment:
+    displayName: Comment
+views:
+  - type: table
+    name: All books
+    order:
+      - file.name
+      - author
+      - formula.stars
+      - status
+      - finished
+      - comment
+    sort:
+      - property: finished
+        direction: DESC
+  - type: table
+    name: By rating
+    order:
+      - file.name
+      - author
+      - formula.stars
+      - comment
+    sort:
+      - property: rating
+        direction: DESC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: By author
+    groupBy:
+      property: author
+      direction: ASC
+    order:
+      - file.name
+      - formula.stars
+      - finished
+      - comment

@@ -11,6 +11,7 @@ description: Personal site and portfolio of Konrad Simlinger.
     <a href="https://github.com/KonradSimlinger">Github</a>
     <a href="https://www.linkedin.com/in/TODO">linkedin</a>
     <a href="mailto:konradsimlinger@gmail.com">email</a>
+    <a href="./books/">books</a>
   </nav>
 
   <p class="bio">I am a Software Engineer passionate about backend development, DevOps, and network engineering.</p>

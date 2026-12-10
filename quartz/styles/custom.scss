@@ -255,6 +255,9 @@ pre,
 
 .landing a.internal {
   background: none;
+}
+
+.landing .card a.internal {
   padding: 0;
 }
 
@@ -351,4 +354,31 @@ pre,
     grid-template-columns: 1fr;
     gap: 0.35rem;
   }
+}
+
+// Books base: keep short columns on one line, let the comment (last column) wrap
+.bases-table {
+  td {
+    line-height: 1.45;
+    white-space: nowrap;
+    vertical-align: top;
+  }
+
+  td:last-child {
+    white-space: normal;
+    min-width: 12rem;
+    color: var(--darkgray);
+  }
+
+  td[data-value^="★"],
+  td[data-value^="☆"] {
+    color: var(--secondary);
+    letter-spacing: 0.08em;
+  }
+}
+
+.landing .socials a {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1.2;
 }
