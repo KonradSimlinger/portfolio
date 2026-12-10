@@ -29,7 +29,7 @@ description: Personal site and portfolio of Konrad Simlinger.
     <a class="card" href="https://github.com/KonradSimlinger/portfolio">
       <span class="card-title">This website</span>
       <span class="card-text">My portfolio and public vault using quartz</span>
-      <span class="card-meta">Quartz, TypeScript, Markdown · 2025</span>
+      <span class="card-meta">Quartz, TypeScript, Markdown · 2026</span>
     </a>
   </div>
 
