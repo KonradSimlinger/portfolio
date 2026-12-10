@@ -1,3 +1,271 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// Theme inspired by devbook.zip: dotted grid background, green accent gradient,
+// header bar with a bottom border. Home page layout inspired by mwolf.dev.
+
+:root {
+  --accent-from: #437100;
+  --accent-to: #8cc63f;
+  --dot-grid-color: color-mix(in srgb, var(--dark) 7%, transparent);
+  --radius: 8px;
+}
+
+:root[saved-theme="dark"] {
+  --accent-from: #84cc16;
+  --accent-to: #c8fb84;
+  --dot-grid-color: color-mix(in srgb, var(--dark) 6%, transparent);
+}
+
+:root {
+  --accent-gradient: linear-gradient(115deg, var(--accent-from) 20%, var(--accent-to) 66%);
+}
+
+body {
+  background-image: radial-gradient(circle at center, var(--dot-grid-color) 1px, transparent 1.5px);
+  background-size: 22px 22px;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-image: var(--accent-gradient);
+  opacity: 0.55;
+}
+
+// Header bar: site title on the left, search and theme toggle on the right
+.page-header > header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-bottom: 1px solid var(--lightgray);
+  padding-bottom: 0.75rem;
+  gap: 1rem;
+
+  .page-title {
+    margin: 0;
+    font-size: 1.1rem;
+    flex-grow: 1;
+  }
+
+  .search {
+    flex-grow: 0;
+    min-width: 12rem;
+  }
+}
+
+.search > .search-button {
+  border: 1px solid var(--lightgray);
+  border-radius: var(--radius);
+  background: var(--light);
+
+  &:hover {
+    border-color: var(--gray);
+  }
+}
+
+pre,
+.callout {
+  border-radius: var(--radius);
+}
+
+// Home page
+.landing {
+  margin-top: 2.5rem;
+
+  .greet {
+    font-family: var(--titleFont);
+    font-size: 2.6rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin: 0 0 0.3rem;
+    background-image: var(--accent-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    width: fit-content;
+  }
+
+  .subtitle,
+  .eyebrow,
+  .q-line,
+  .socials a,
+  .card-meta {
+    font-family: var(--codeFont);
+  }
+
+  .subtitle {
+    color: var(--gray);
+    font-size: 0.85rem;
+    margin: 0 0 1rem;
+  }
+
+  .eyebrow {
+    color: var(--gray);
+    font-size: 0.78rem;
+    margin: 2rem 0 0.6rem;
+  }
+
+  .socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 1.6rem;
+
+    a {
+      font-size: 0.78rem;
+      color: var(--darkgray);
+      background: var(--light);
+      border: 1px solid var(--lightgray);
+      border-radius: 999px;
+      padding: 0.3rem 0.75rem;
+      transition:
+        border-color 0.15s,
+        color 0.15s;
+
+      &:hover {
+        border-color: var(--secondary);
+        color: var(--secondary);
+      }
+    }
+  }
+
+  .bio {
+    color: var(--dark);
+    font-size: 1.22rem;
+    line-height: 1.6;
+    margin: 0 0 0.4rem;
+  }
+
+  .aside {
+    color: var(--gray);
+    font-size: 0.95rem;
+    margin: 0;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: 0.75rem;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 0.9rem 1rem;
+    background: var(--light);
+    border: 1px solid var(--lightgray);
+    border-radius: var(--radius);
+    color: var(--darkgray);
+    font-weight: normal;
+    transition:
+      border-color 0.15s,
+      transform 0.15s;
+
+    &:hover {
+      border-color: var(--secondary);
+      transform: translateY(-1px);
+    }
+  }
+
+  .card-title {
+    font-family: var(--headerFont);
+    font-weight: 700;
+    color: var(--dark);
+  }
+
+  .card-text {
+    font-size: 0.92rem;
+  }
+
+  .card-meta {
+    font-size: 0.75rem;
+    color: var(--secondary);
+  }
+
+  // Card holding its own links (an <a> card can't contain other links)
+  .card-with-image {
+    .card-image {
+      display: block;
+      margin: -0.9rem -1rem 0.5rem;
+      border-bottom: 1px solid var(--lightgray);
+      border-radius: var(--radius) var(--radius) 0 0;
+      // the logo has a white background, so keep the frame white in both modes
+      background: #fff;
+      overflow: hidden;
+
+      img {
+        display: block;
+        width: 100%;
+        height: 9rem;
+        object-fit: contain;
+        margin: 0;
+        border-radius: 0;
+      }
+    }
+
+    a.card-title {
+      font-weight: 700;
+      color: var(--dark);
+
+      &:hover {
+        color: var(--secondary);
+      }
+    }
+  }
+
+  .card-links {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 0.2rem;
+    font-family: var(--codeFont);
+    font-size: 0.75rem;
+
+    a {
+      color: var(--secondary);
+      font-weight: normal;
+
+      &:hover {
+        color: var(--tertiary);
+      }
+    }
+  }
+
+  .quote-block {
+    border-left: 2px solid var(--secondary);
+    margin-top: 2rem;
+    padding: 0.15rem 0 0.15rem 0.9rem;
+
+    .eyebrow {
+      margin-top: 0;
+    }
+  }
+
+  .q-line {
+    color: var(--darkgray);
+    font-size: 0.85rem;
+    margin: 0.25rem 0;
+  }
+}
+
+.landing a.external > svg.external-icon,
+.landing a.external > svg {
+  display: none;
+}
+
+.landing a.internal {
+  background: none;
+  padding: 0;
+}
+
+.landing .cards {
+  align-items: start;
+}
+
+.landing .card-links {
+  align-items: baseline;
+
+  a {
+    margin: 0;
+  }
+}
