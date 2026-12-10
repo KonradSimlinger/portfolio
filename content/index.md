@@ -32,9 +32,52 @@ description: Personal site and portfolio of Konrad Simlinger.
     </a>
   </div>
 
-  <div class="quote-block">
-    <div class="eyebrow">// currently</div>
-    <p class="q-line">learning: TODO</p>
-    <p class="q-line">reading: TODO</p>
+  <div class="eyebrow">tech I've used</div>
+  <div class="stack">
+    <div class="stack-row">
+      <span class="stack-label">languages</span>
+      <span class="chips">
+        <span class="chip">Java</span>
+        <span class="chip">Kotlin</span>
+        <span class="chip">TypeScript</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">Python</span>
+        <span class="chip learning">Rust</span>
+      </span>
+    </div>
+    <div class="stack-row">
+      <span class="stack-label">frontend</span>
+      <span class="chips">
+        <span class="chip">Angular</span>
+        <span class="chip">React</span>
+        <span class="chip">SolidJS</span>
+        <span class="chip">WebAssembly</span>
+      </span>
+    </div>
+    <div class="stack-row">
+      <span class="stack-label">backend</span>
+      <span class="chips">
+        <span class="chip">Spring</span>
+        <span class="chip">Mockito</span>
+      </span>
+    </div>
+    <div class="stack-row">
+      <span class="stack-label">devops</span>
+      <span class="chips">
+        <span class="chip">Git</span>
+        <span class="chip">Docker</span>
+        <span class="chip">Jenkins</span>
+        <span class="chip">Argo CD</span>
+        <span class="chip learning">Kubernetes</span>
+      </span>
+    </div>
+    <div class="stack-row">
+      <span class="stack-label">tools</span>
+      <span class="chips">
+        <span class="chip">Quartz</span>
+        <span class="chip">Markdown</span>
+      </span>
+    </div>
+    <div class="stack-legend"><span class="chip learning">dashed</span> = currently learning</div>
   </div>
 </div>

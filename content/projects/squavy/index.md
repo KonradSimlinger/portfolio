@@ -13,13 +13,11 @@ tags:
 - **Year:** 2025
 - **Source:** [Squavy-DAW on GitHub](https://github.com/Squavy-DAW)
 
-## Documentation
+## Documentation | TODO
 
 - [[features|Features]]: what Squavy can do
 - [[architecture|Architecture]]: how it is built
-- [[getting-started|Getting started]]: running it locally
-- [[devlog|Devlog]]: notes from development
 
 ## Why I built it
 
-TODO: the motivation behind Squavy and what you wanted to learn or prove with it.
+Squavy was the project my team and I worked on as our diploma project.
