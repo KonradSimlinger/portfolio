@@ -1,18 +1,15 @@
 @use "./variables.scss" as *;
 
-// Theme inspired by devbook.zip: dotted grid background, green accent gradient,
-// header bar with a bottom border. Home page layout inspired by mwolf.dev.
-
 :root {
-  --accent-from: #437100;
-  --accent-to: #8cc63f;
+  --accent-from: #6d28d9;
+  --accent-to: #9333ea;
   --dot-grid-color: color-mix(in srgb, var(--dark) 7%, transparent);
   --radius: 8px;
 }
 
 :root[saved-theme="dark"] {
-  --accent-from: #84cc16;
-  --accent-to: #c8fb84;
+  --accent-from: #a78bfa;
+  --accent-to: #c084fc;
   --dot-grid-color: color-mix(in srgb, var(--dark) 6%, transparent);
 }
 
@@ -33,7 +30,7 @@ hr {
 }
 
 // Header bar: site title on the left, search and theme toggle on the right
-.page-header > header {
+.page-header>header {
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -53,7 +50,7 @@ hr {
   }
 }
 
-.search > .search-button {
+.search>.search-button {
   border: 1px solid var(--lightgray);
   border-radius: var(--radius);
   background: var(--light);
@@ -190,7 +187,7 @@ pre,
       margin: -0.9rem -1rem 0.5rem;
       border-bottom: 1px solid var(--lightgray);
       border-radius: var(--radius) var(--radius) 0 0;
-      // soft surface that follows the theme: pale green-grey in light mode, raised dark grey in dark mode
+      // soft surface that follows the theme: pale purple-grey in light mode, raised dark grey in dark mode
       background: color-mix(in srgb, var(--lightgray) 55%, var(--light));
       overflow: hidden;
 
@@ -248,8 +245,8 @@ pre,
   }
 }
 
-.landing a.external > svg.external-icon,
-.landing a.external > svg {
+.landing a.external>svg.external-icon,
+.landing a.external>svg {
   display: none;
 }
 

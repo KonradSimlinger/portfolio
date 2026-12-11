@@ -41,7 +41,7 @@ npx tsx --test quartz/util/path.test.ts   # a single test file
 
 ## Site design
 
-The look follows devbook.zip (green palette, dotted grid background, accent gradient) and the homepage layout follows mwolf.dev (name on top, then about-me sections).
+The look follows devbook.zip (but with a purple palette, dotted grid background, accent gradient).
 
 - Colors are set in `quartz.config.yaml` under `theme.colors`. Keep `@quartz-themes/core` disabled; it would override them. In `custom.scss`, use the theme variables (`--light`, `--lightgray`, `--secondary`, ...) so both light and dark mode work; check both after visual changes.
 - The homepage is raw HTML inside `<div class="landing">` in `content/index.md`. Sidebar and page-chrome components are hidden there with `condition: not-index` in `quartz.config.yaml`.
