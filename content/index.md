@@ -4,7 +4,7 @@ description: Personal site and portfolio of Konrad Simlinger.
 ---
 
 <div class="landing">
-  <h1 class="greet">Hello Visitor, I'm Konrad.</h1>
+  <h1 class="greet">Hello Visitor, my name is Konrad Simlinger</h1>
   <p class="subtitle">Software Engineer · Vienna</p>
 
   <nav class="socials" aria-label="Social links">
@@ -52,7 +52,7 @@ description: Personal site and portfolio of Konrad Simlinger.
         <span class="chip">Angular</span>
         <span class="chip">React</span>
         <span class="chip">SolidJS</span>
-        <span class="chip">WebAssembly</span>
+        <span class="chip learning">WebAssembly</span>
       </span>
     </div>
     <div class="stack-row">
