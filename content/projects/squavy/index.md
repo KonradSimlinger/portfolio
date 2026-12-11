@@ -20,7 +20,7 @@ tags:
 
 ## Why I built it
 
-Squavy was the project my team and I worked on as our diploma project.
+Squavy was the project my team and I worked on as our diploma project. We wanted to create something where you can interact with others. Some time before we thought of this project, we wanted to create a decentralized messaging app akin to matrix. After brainstorming a few hours we arrived at our conclusion to create some kind of music production website, thus Squavy was born. Squavy underwent many development cycles and was even renamed once.
 
 # How Squavy works
 

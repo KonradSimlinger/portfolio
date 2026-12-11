@@ -1,20 +1,12 @@
 @use "./variables.scss" as *;
 
 :root {
-  --accent-from: #6d28d9;
-  --accent-to: #9333ea;
-  --dot-grid-color: color-mix(in srgb, var(--dark) 7%, transparent);
+  --dot-grid-color: color-mix(in srgb, var(--dark) 4%, transparent);
   --radius: 8px;
 }
 
 :root[saved-theme="dark"] {
-  --accent-from: #a78bfa;
-  --accent-to: #c084fc;
-  --dot-grid-color: color-mix(in srgb, var(--dark) 6%, transparent);
-}
-
-:root {
-  --accent-gradient: linear-gradient(115deg, var(--accent-from) 20%, var(--accent-to) 66%);
+  --dot-grid-color: color-mix(in srgb, var(--dark) 3.5%, transparent);
 }
 
 body {
@@ -25,8 +17,7 @@ body {
 hr {
   border: none;
   height: 1px;
-  background-image: var(--accent-gradient);
-  opacity: 0.55;
+  background-color: var(--lightgray);
 }
 
 // Header bar: site title on the left, search and theme toggle on the right
@@ -75,11 +66,7 @@ pre,
     font-weight: 800;
     letter-spacing: -0.02em;
     margin: 0 0 0.3rem;
-    background-image: var(--accent-gradient);
-    background-clip: text;
-    -webkit-background-clip: text;
-    color: transparent;
-    width: fit-content;
+    color: var(--secondary);
   }
 
   .subtitle,
@@ -301,7 +288,6 @@ pre,
   .chip {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
     font-family: var(--codeFont);
     font-size: 0.78rem;
     color: var(--darkgray);
@@ -311,14 +297,6 @@ pre,
     padding: 0.15rem 0.65rem;
     transition: border-color 0.15s;
 
-    &::before {
-      content: "";
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background-image: var(--accent-gradient);
-    }
-
     &:hover {
       border-color: var(--secondary);
     }
@@ -326,10 +304,6 @@ pre,
     &.learning {
       background: transparent;
       border: 1px dashed var(--gray);
-
-      &::before {
-        background: var(--gray);
-      }
     }
   }
 
