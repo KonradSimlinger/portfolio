@@ -33,6 +33,30 @@ description: Personal site and portfolio of Konrad Simlinger.
     </a>
   </div>
 
+  <aside class="journey"><div class="journey-inner">
+    <div class="eyebrow">education &amp; work</div>
+    <ol class="timeline">
+      <li class="timeline-item">
+        <span class="card-meta">2020 – 2025</span>
+        <span class="card-title">HTL Spengergasse</span>
+        <span class="card-text">Information Technology</span>
+        <span class="card-text">Vienna, Austria</span>
+        <ol class="timeline nested">
+          <li class="timeline-item">
+            <span class="card-meta">2024 July-August</span>
+            <span class="card-title">Internship</span>
+            <span class="card-text">A1 Telekom Austria, Research on Retrieval-Augmented Generation</span>
+          </li>
+        </ol>
+      </li>
+      <li class="timeline-item">
+        <span class="card-meta">October 2025 – June 2026</span>
+        <span class="card-title">Rettungssanitäter (Zivildiener)</span>
+        <span class="card-text">SMD Rettungsdienst und Krankentransport GmbH</span>
+      </li>
+    </ol>
+  </div></aside>
+
   <div class="eyebrow">tech I've used</div>
   <div class="stack">
     <div class="stack-row">
